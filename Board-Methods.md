@@ -15,6 +15,7 @@ Sets the tile at the given coordinates to the given character. If the tile is al
 ***
 #### `check_capacity`(verify=False)
 - `verify`: if set to true, forces the method to check each individual tile to see if it is empty or not.
+
 Returns the number of spaces left on the board. Without `verify`, the method relies on a separate variable incremented when a player makes a move to calculate the number of spaces remaining (more efficient).
 ***
 #### `reset`(no arguments)
