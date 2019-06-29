@@ -1,0 +1,3 @@
+# TicTacToePlus Wiki
+## Directory:
+* Methods
