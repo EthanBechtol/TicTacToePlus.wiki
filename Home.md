@@ -1,3 +1,3 @@
 # TicTacToePlus Wiki
 ## Directory:
-* Methods
+* [Methods](https://github.com/EthanBechtol/TicTacToePlus/wiki/Board-Methods)
