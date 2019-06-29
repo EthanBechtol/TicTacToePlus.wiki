@@ -10,6 +10,7 @@ Prints the board to the console in text.
 #### `set_tile`(row: int, column: int, character: str)
 - `row / column`: specifies the space in which to edit the tile.
 - `character`: the character to place in the tile (i.e. 'x' or 'o').
+
 Sets the tile at the given coordinates to the given character. If the tile is already occupied, throws an OccupiedSpaceError exception.
 ***
 #### `check_capacity`(verify=False)
