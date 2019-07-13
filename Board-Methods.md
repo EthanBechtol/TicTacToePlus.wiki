@@ -21,5 +21,5 @@ Returns the number of spaces left on the board. Without `verify`, the method rel
 #### `reset`(no arguments)
 Resets the board and any additional statistics.
 ***
-#### `check_win_horizonal` `check_win_vertical` `check_win_slant_right` `check_win_slant_left` (row: int, column: int)
-Checks whether or not a character has satisfied a win condition by spanning across the board in a given direction (horizontally, vertically, or diagonally). Uses a given coordinate position to infer the character it is checking for and evaluates that row/column/diagonal accordingly.
+#### `check_any_win` `check_win_horizonal` `check_win_vertical` `check_win_slant_right` `check_win_slant_left` (row: int, column: int)
+Checks whether or not a character has satisfied a win condition by spanning across the board in a given direction (horizontally, vertically, or diagonally). Uses a given coordinate position to infer the character it is checking for and evaluates that row/column/diagonal accordingly. `check_any_win` checks all win cases.
