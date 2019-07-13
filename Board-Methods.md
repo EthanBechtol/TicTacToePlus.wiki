@@ -7,6 +7,11 @@ Returns a 2d tile array contaning the current board state.
 
 Prints the board to the console in text.
 ***
+#### `print_endscreen`(timer_data: TimerManager)
+- `timer_data`: an argument that allows individual player timer data to be printed on the end screen.
+
+Prints an end screen for the game that contains: moves made and how long players spent making their moves.
+***
 #### `set_tile`(row: int, column: int, character: str)
 - `row / column`: specifies the space in which to edit the tile.
 - `character`: the character to place in the tile (i.e. 'x' or 'o').
