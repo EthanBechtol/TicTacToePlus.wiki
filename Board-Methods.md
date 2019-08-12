@@ -2,8 +2,9 @@
 #### `get_board` (no arguments)
 Returns a 2d tile array contaning the current board state.
 ***
-#### `print_board`(show_coordinates=True)
+#### `print_board`(show_coordinates=True, underlining=True)
 - `show_coordinates`: optional argument that enables coordinate numbers on the top/left of the game board.
+- `underlining`: optional argument that determines whether or not underlining will be used. Some systems may not support the method used thus resulting in unreadable text.
 
 Prints the board to the console in text.
 ***
